@@ -6,14 +6,13 @@
 
 ---
 
-I'm Aaditi Deshmukh, a second-year BSc Computer Science student from Mumbai, India.
+I'm **Aaditi Deshmukh**, a second-year BSc Computer Science student from Mumbai, India who likes figuring out how things work and building useful software.
 
-- 🚀 **Building now:** CodeSense, a codebase Q&A app
-- 🌍 **Goal:** to grow as a software developer
-- 🤝 **Open to:** internships and entry-level roles
-- 💬 Any questions? Feel free to reach out!
-
-[LinkedIn](https://www.linkedin.com/in/aaditi-deshmukh-038671372)
+- 🔨 **Building now:** CodeSense, an app that answers questions about a codebase with citations
+- 🧠 **Into:** Problem solving, understanding how systems work, AI, and full-stack development
+- 🎯 **Goal:** To grow as a software developer
+- 🤝 **Open to:** Internships and entry-level roles
+- 💬 **Say hi:** Questions or collaboration ideas are always welcome — reach out on [LinkedIn](https://www.linkedin.com/in/aaditi-deshmukh-038671372)
 
 <h2 align="center">Featured Projects</h2>
 
