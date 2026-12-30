@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Animated abstract dark banner with mint green waves">
+  <title>Animated profile banner</title>
+  <desc>Abstract dark banner with softly flowing mint green harmonic waves and pulsing signal nodes.</desc>
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="1" y="1" width="1198" height="258" rx="10" />
+    </clipPath>
+
+    <radialGradient id="glow-center" cx="50%" cy="62%" r="58%">
+      <stop offset="0%" stop-color="#39d99a" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#39d99a" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="18%" cy="40%" r="36%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-right" cx="82%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="wave-mint-strong" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d99a" stop-opacity="0.08" />
+      <stop offset="22%" stop-color="#39d99a" stop-opacity="0.88" />
+      <stop offset="50%" stop-color="#62f0b8" stop-opacity="1" />
+      <stop offset="78%" stop-color="#39d99a" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#39d99a" stop-opacity="0.08" />
+    </linearGradient>
+
+    <linearGradient id="wave-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.04" />
+      <stop offset="35%" stop-color="#8b5cf6" stop-opacity="0.58" />
+      <stop offset="68%" stop-color="#39d99a" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.04" />
+    </linearGradient>
+
+    <linearGradient id="wave-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.04" />
+      <stop offset="32%" stop-color="#3b82f6" stop-opacity="0.52" />
+      <stop offset="68%" stop-color="#39d99a" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#39d99a" stop-opacity="0.04" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#39d99a" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-fill-soft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="fine-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262d" stroke-width="0.65" opacity="0.55" />
+    </pattern>
+
+    <linearGradient id="vignette-side" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0e14" stop-opacity="0.88" />
+      <stop offset="14%" stop-color="#0b0e14" stop-opacity="0" />
+      <stop offset="86%" stop-color="#0b0e14" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0.88" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .drift-a {
+      animation: driftA 9s ease-in-out infinite;
+    }
+    .drift-b {
+      animation: driftB 11.5s ease-in-out infinite;
+    }
+    .drift-c {
+      animation: driftC 14s ease-in-out infinite;
+    }
+    .pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseNode 3.2s ease-in-out infinite;
+    }
+    .ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: expandRing 3.2s ease-out infinite;
+    }
+    .sweep {
+      stroke-dasharray: 220 980;
+      animation: sweepLine 7.5s linear infinite;
+    }
+    @keyframes driftA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(10px); }
+    }
+    @keyframes driftC {
+      0%, 100% { transform: translateY(-4px); }
+      50% { transform: translateY(7px); }
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 0.75; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.22); }
+    }
+    @keyframes expandRing {
+      0% { opacity: 0.55; transform: scale(0.9); }
+      75% { opacity: 0; transform: scale(2.6); }
+      100% { opacity: 0; transform: scale(2.6); }
+    }
+    @keyframes sweepLine {
+      from { stroke-dashoffset: 1200; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drift-a, .drift-b, .drift-c, .pulse, .ring, .sweep {
+        animation: none;
+      }
+      .sweep {
+        stroke-dasharray: none;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Base dark card fill and ambient glows -->
+    <rect width="1200" height="260" fill="#0b0e14" />
+    <rect width="1200" height="260" fill="url(#fine-grid)" />
+    <rect width="1200" height="260" fill="url(#glow-left)" />
+    <rect width="1200" height="260" fill="url(#glow-right)" />
+    <rect width="1200" height="260" fill="url(#glow-center)" />
+
+    <!-- Subtle horizontal center guide -->
+    <line x1="0" y1="138" x2="1200" y2="138" stroke="#2d333b" stroke-width="0.8" stroke-dasharray="4 8" opacity="0.7" />
+
+    <!-- Back translucent violet-mint ribbon -->
+    <g class="drift-c">
+      <path d="M -20 156 C 140 94, 290 212, 460 144 C 630 76, 780 198, 960 124 C 1070 78, 1140 128, 1220 112 L 1220 265 L -20 265 Z" fill="url(#ribbon-fill-soft)" />
+      <path d="M -20 156 C 140 94, 290 212, 460 144 C 630 76, 780 198, 960 124 C 1070 78, 1140 128, 1220 112" fill="none" stroke="url(#wave-violet)" stroke-width="1.6" />
+    </g>
+
+    <!-- Mid blue-mint wave -->
+    <g class="drift-b">
+      <path d="M -20 118 C 120 176, 260 66, 420 132 C 580 198, 720 68, 890 136 C 1030 192, 1130 112, 1220 132" fill="none" stroke="url(#wave-blue)" stroke-width="1.7" />
+      <path d="M -20 168 C 170 206, 330 98, 520 152 C 710 206, 860 92, 1040 148 C 1110 170, 1170 158, 1220 146" fill="none" stroke="#39d99a" stroke-width="0.9" opacity="0.24" />
+    </g>
+
+    <!-- Foreground primary mint wave + soft area fill -->
+    <g class="drift-a">
+      <path d="M -20 142 C 130 84, 265 204, 430 138 C 595 72, 745 192, 915 118 C 1035 66, 1135 154, 1220 126 L 1220 265 L -20 265 Z" fill="url(#ribbon-fill)" />
+      <path d="M -20 142 C 130 84, 265 204, 430 138 C 595 72, 745 192, 915 118 C 1035 66, 1135 154, 1220 126" fill="none" stroke="url(#wave-mint-strong)" stroke-width="2.5" stroke-linecap="round" />
+      <!-- Traveling luminous highlight pulse along primary curve -->
+      <path d="M -20 142 C 130 84, 265 204, 430 138 C 595 72, 745 192, 915 118 C 1035 66, 1135 154, 1220 126" fill="none" stroke="#96fbd3" stroke-width="2.8" stroke-linecap="round" pathLength="1200" class="sweep" opacity="0.72" />
+
+      <!-- Pulsing signal nodes placed mathematically along the primary curve -->
+      <g>
+        <circle cx="199.4" cy="143" r="5" fill="#39d99a" opacity="0.35" class="ring" style="animation-delay:0s" />
+        <circle cx="199.4" cy="143" r="3.4" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" class="pulse" style="animation-delay:0s" />
+      </g>
+      <g>
+        <circle cx="430" cy="138" r="5" fill="#39d99a" opacity="0.38" class="ring" style="animation-delay:0.75s" />
+        <circle cx="430" cy="138" r="3.6" fill="#62f0b8" stroke="#0b0e14" stroke-width="1.1" class="pulse" style="animation-delay:0.75s" />
+      </g>
+      <g>
+        <circle cx="670.6" cy="131" r="5.5" fill="#39d99a" opacity="0.4" class="ring" style="animation-delay:1.5s" />
+        <circle cx="670.6" cy="131" r="4" fill="#62f0b8" stroke="#0b0e14" stroke-width="1.2" class="pulse" style="animation-delay:1.5s" />
+      </g>
+      <g>
+        <circle cx="915" cy="118" r="5" fill="#39d99a" opacity="0.35" class="ring" style="animation-delay:2.25s" />
+        <circle cx="915" cy="118" r="3.4" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" class="pulse" style="animation-delay:2.25s" />
+      </g>
+    </g>
+
+    <!-- Delicate decorative micro-dots floating softly -->
+    <circle cx="152" cy="72" r="1.4" fill="#39d99a" opacity="0.42" class="pulse" style="animation-delay:0.3s" />
+    <circle cx="384" cy="64" r="1.2" fill="#8b5cf6" opacity="0.48" class="pulse" style="animation-delay:1.1s" />
+    <circle cx="486" cy="206" r="1.3" fill="#39d99a" opacity="0.35" class="pulse" style="animation-delay:2.0s" />
+    <circle cx="718" cy="56" r="1.5" fill="#62f0b8" opacity="0.40" class="pulse" style="animation-delay:0.6s" />
+    <circle cx="806" cy="198" r="1.2" fill="#3b82f6" opacity="0.45" class="pulse" style="animation-delay:1.5s" />
+    <circle cx="1044" cy="76" r="1.4" fill="#39d99a" opacity="0.42" class="pulse" style="animation-delay:2.3s" />
+    <circle cx="1088" cy="196" r="1.2" fill="#ec4899" opacity="0.36" class="pulse" style="animation-delay:0.8s" />
+
+    <!-- Subtle top and bottom edge fade -->
+    <rect width="1200" height="260" fill="url(#vignette-side)" />
+  </g>
+
+  <!-- Crisp thin white rounded border matching the two cards below -->
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="none" stroke="#e6edf3" stroke-width="1.2" />
+</svg>
