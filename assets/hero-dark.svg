@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title-d desc-d">
+  <title id="title-d">Aaditi Deshmukh — Full Stack &amp; AI Developer</title>
+  <desc id="desc-d">I build web and AI apps that solve real problems. Mumbai, India. Git graph showing learning branch with CodeSense, Personal Expense Tracker and skills: Next.js, React, TypeScript, Python, FastAPI, Flask, Tailwind CSS, Supabase, PostgreSQL, Gemini.</desc>
+  <defs>
+    <linearGradient id="bg-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1815" />
+      <stop offset="100%" stop-color="#231f1a" />
+    </linearGradient>
+    <pattern id="dots-d" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#322b24" opacity="0.65" />
+    </pattern>
+    <clipPath id="card-d">
+      <rect x="0.5" y="0.5" width="1199" height="419" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .draw-line {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation-name: drawStroke-d;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      animation-fill-mode: forwards;
+    }
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn-d 0.45s ease-out forwards;
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing-d 3.2s ease-out infinite;
+    }
+    .pulse-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot-d 3.2s ease-in-out infinite;
+    }
+    .pulse-dot-subtle {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseSubtle-d 4.2s ease-in-out infinite;
+    }
+    @keyframes drawStroke-d {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeIn-d {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes pulseRing-d {
+      0% { transform: scale(1); opacity: 0.48; }
+      70% { transform: scale(2.35); opacity: 0; }
+      100% { transform: scale(2.35); opacity: 0; }
+    }
+    @keyframes pulseDot-d {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.14); }
+    }
+    @keyframes pulseSubtle-d {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.22); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .draw-line {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+      .fade-in {
+        animation: none;
+        opacity: 1;
+      }
+      .pulse-ring, .pulse-dot, .pulse-dot-subtle {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Card background and subtle drafting dot grid -->
+  <g clip-path="url(#card-d)">
+    <rect width="1200" height="420" fill="url(#bg-d)" />
+    <rect width="1200" height="420" fill="url(#dots-d)" />
+
+    <!-- Subtle top accent rule (amber -> coral -> lime) -->
+    <rect x="0" y="0" width="460" height="3.5" fill="#f5a623" />
+    <rect x="460" y="0" width="380" height="3.5" fill="#f26d5b" />
+    <rect x="840" y="0" width="360" height="3.5" fill="#a3d95b" />
+
+    <!-- Top editorial git header strip -->
+    <text x="48" y="29" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#948573">$ git log --graph --all --decorate</text>
+    <text x="1152" y="29" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#948573">~/AaditiDeshmukh01</text>
+    <line x1="48" y1="44" x2="1152" y2="44" stroke="#352e26" stroke-width="1" />
+
+    <!-- Subtle divider between intro column and git graph lanes -->
+    <line x1="504" y1="68" x2="504" y2="296" stroke="#352e26" stroke-width="1" stroke-dasharray="3 5" />
+
+    <!-- Left intro column -->
+    <g>
+      <rect x="48" y="72" width="252" height="30" rx="15" fill="#212918" stroke="#54722b" stroke-width="1.2" />
+      <circle cx="65" cy="87" r="4.5" fill="#a3d95b" opacity="0.32" class="pulse-ring" style="animation-delay:0.5s" />
+      <circle cx="65" cy="87" r="4" fill="#a3d95b" class="pulse-dot" style="animation-delay:0.5s" />
+      <text x="79" y="91.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="600" fill="#b9e47f">HEAD -&gt; open to internships</text>
+    </g>
+
+    <text x="48" y="154" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="48" font-weight="800" letter-spacing="-1.2" fill="#f6f0e6">Aaditi Deshmukh</text>
+    <text x="48" y="188" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="21" font-weight="600" fill="#f8bc55">Full Stack &amp; AI Developer</text>
+
+    <text x="48" y="224" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="16.5" font-weight="400" fill="#c4b6a4">I build web and AI apps that solve</text>
+    <text x="48" y="248" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="16.5" font-weight="400" fill="#c4b6a4">real problems.</text>
+
+    <!-- Location pin icon + city -->
+    <g transform="translate(48, 272)">
+      <path d="M7 1C4.24 1 2 3.24 2 6c0 3.75 5 8.5 5 8.5s5-4.75 5-8.5c0-2.76-2.24-5-5-5zm0 6.8a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6z" fill="#948573" />
+      <text x="20" y="12" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="13.5" fill="#948573">Mumbai, India</text>
+    </g>
+
+    <!-- Git graph subtle section label in right column -->
+    <text x="526" y="69" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#948573">BRANCHES</text>
+
+    <!-- Main "learning" horizontal spine across bottom -->
+    <path d="M 48 326 L 1030 326" fill="none" stroke="#f5a623" stroke-width="3.6" stroke-linecap="round" pathLength="1" class="draw-line" style="animation-delay:0s;animation-duration:1.35s" />
+    <!-- Spine start anchor node -->
+    <circle cx="48" cy="326" r="5.5" fill="#f5a623" stroke="#1b1815" stroke-width="2" />
+    <!-- Arrowhead at spine end -->
+    <g class="fade-in" style="animation-delay:1.15s">
+      <path d="M 1022 320.5 L 1031 326 L 1022 331.5" fill="none" stroke="#f5a623" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Project branches -->
+    
+      <!-- Branch: CodeSense -->
+      <path d="M 572 326 C 610.48 326, 603.08 126, 646 126 L 950 126" fill="none" stroke="#f26d5b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="draw-line" style="animation-delay:0.55s;animation-duration:1.00s" />
+      <g class="fade-in" style="animation-delay:0.55s">
+        <circle cx="572" cy="326" r="5.5" fill="#f26d5b" stroke="#1b1815" stroke-width="2" />
+      </g>
+      
+        <g class="fade-in" style="animation-delay:0.90s">
+          <circle cx="686" cy="126" r="5" fill="#1b1815" stroke="#f26d5b" stroke-width="2.4" />
+        </g>
+        <g class="fade-in" style="animation-delay:1.12s">
+          <circle cx="778" cy="126" r="5" fill="#1b1815" stroke="#f26d5b" stroke-width="2.4" />
+        </g>
+        <g class="fade-in" style="animation-delay:1.34s">
+          <circle cx="868" cy="126" r="5" fill="#1b1815" stroke="#f26d5b" stroke-width="2.4" />
+        </g>
+      <g class="fade-in" style="animation-delay:1.40s">
+        <circle cx="950" cy="126" r="6.5" fill="#f26d5b" opacity="0.28" class="pulse-ring" style="animation-delay:0.20s" />
+        <circle cx="950" cy="126" r="6" fill="#f26d5b" stroke="#1b1815" stroke-width="2" class="pulse-dot" style="animation-delay:0.20s" />
+      </g>
+      <g class="fade-in" style="animation-delay:1.45s">
+        <rect x="968" y="113" width="93" height="26" rx="13" fill="#2f1e1b" stroke="#803930" stroke-width="1.2" />
+        <circle cx="980" cy="126" r="3.2" fill="#f26d5b" />
+        <text x="989" y="130" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="600" fill="#f68f80">CodeSense</text>
+        <text x="932" y="149" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#948573">answers with code</text>
+      </g>
+
+      <!-- Branch: Expense Tracker -->
+      <path d="M 682 326 C 722.56 326, 714.76 222, 760 222 L 950 222" fill="none" stroke="#a3d95b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="draw-line" style="animation-delay:0.85s;animation-duration:0.95s" />
+      <g class="fade-in" style="animation-delay:0.85s">
+        <circle cx="682" cy="326" r="5.5" fill="#a3d95b" stroke="#1b1815" stroke-width="2" />
+      </g>
+      
+        <g class="fade-in" style="animation-delay:1.20s">
+          <circle cx="792" cy="222" r="5" fill="#1b1815" stroke="#a3d95b" stroke-width="2.4" />
+        </g>
+        <g class="fade-in" style="animation-delay:1.42s">
+          <circle cx="872" cy="222" r="5" fill="#1b1815" stroke="#a3d95b" stroke-width="2.4" />
+        </g>
+      <g class="fade-in" style="animation-delay:1.65s">
+        <circle cx="950" cy="222" r="6.5" fill="#a3d95b" opacity="0.28" class="pulse-ring" style="animation-delay:1.20s" />
+        <circle cx="950" cy="222" r="6" fill="#a3d95b" stroke="#1b1815" stroke-width="2" class="pulse-dot" style="animation-delay:1.20s" />
+      </g>
+      <g class="fade-in" style="animation-delay:1.70s">
+        <rect x="968" y="209" width="138" height="26" rx="13" fill="#212918" stroke="#54722b" stroke-width="1.2" />
+        <circle cx="980" cy="222" r="3.2" fill="#a3d95b" />
+        <text x="989" y="226" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="600" fill="#b9e47f">Expense Tracker</text>
+        <text x="932" y="245" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#948573">spending &amp; charts</text>
+      </g>
+
+    <!-- Main branch label pill -->
+    <g class="fade-in" style="animation-delay:1.25s">
+      <rect x="1056" y="312" width="96" height="28" rx="14" fill="#2e2416" stroke="#7d5514" stroke-width="1.3" />
+      <circle cx="1069" cy="326" r="3.8" fill="#f5a623" />
+      <text x="1079" y="330.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700" fill="#f8bc55">learning</text>
+    </g>
+
+    <!-- Skills as compact commit tags along the learning spine -->
+    
+      <g class="fade-in" style="animation-delay:0.18s">
+        <line x1="102.5" y1="330" x2="102.5" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="102.5" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:0.00s" />
+        <rect x="68" y="358" width="69" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="102.5" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Next.js</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.26s">
+        <line x1="186.9" y1="330" x2="186.9" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="186.9" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:0.31s" />
+        <rect x="159.4" y="358" width="55" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="186.9" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">React</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.34s">
+        <line x1="281.9" y1="330" x2="281.9" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="281.9" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:0.62s" />
+        <rect x="236.9" y="358" width="90" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="281.9" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">TypeScript</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.42s">
+        <line x1="380.3" y1="330" x2="380.3" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="380.3" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:0.93s" />
+        <rect x="349.3" y="358" width="62" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="380.3" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Python</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.50s">
+        <line x1="468.3" y1="330" x2="468.3" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="468.3" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:1.24s" />
+        <rect x="433.8" y="358" width="69" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="468.3" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">FastAPI</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.58s">
+        <line x1="552.7" y1="330" x2="552.7" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="552.7" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:1.55s" />
+        <rect x="525.2" y="358" width="55" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="552.7" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Flask</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.66s">
+        <line x1="654.7" y1="330" x2="654.7" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="654.7" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:1.86s" />
+        <rect x="602.7" y="358" width="104" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="654.7" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Tailwind CSS</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.74s">
+        <line x1="767.1" y1="330" x2="767.1" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="767.1" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:2.17s" />
+        <rect x="729.1" y="358" width="76" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="767.1" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Supabase</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.82s">
+        <line x1="872.6" y1="330" x2="872.6" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="872.6" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:2.48s" />
+        <rect x="827.6" y="358" width="90" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="872.6" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">PostgreSQL</text>
+      </g>
+
+      <g class="fade-in" style="animation-delay:0.90s">
+        <line x1="971" y1="330" x2="971" y2="358" stroke="#3c342b" stroke-width="1.2" stroke-dasharray="2 2" />
+        <circle cx="971" cy="326" r="3.8" fill="#1b1815" stroke="#f5a623" stroke-width="2" class="pulse-dot-subtle" style="animation-delay:2.79s" />
+        <rect x="940" y="358" width="62" height="26" rx="7" fill="#26211c" stroke="#3c342b" stroke-width="1" />
+        <text x="971" y="375" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.2" font-weight="500" fill="#c4b6a4">Gemini</text>
+      </g>
+
+    <!-- Subtle footer note inside graph -->
+    <text x="1152" y="406" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#948573">commit tags · 10 skills</text>
+    <text x="48" y="406" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#948573">origin/learning</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="18" fill="none" stroke="#3c342b" stroke-width="1" />
+</svg>
