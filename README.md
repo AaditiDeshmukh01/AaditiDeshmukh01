@@ -15,6 +15,19 @@ I'm Aaditi Deshmukh, a second-year BSc Computer Science student from Mumbai, Ind
 
 [LinkedIn](https://www.linkedin.com/in/aaditi-deshmukh-038671372)
 
+<h2 align="center">Featured Projects</h2>
+
+---
+
+<p align="center">
+  <a href="https://codesense-azure.vercel.app">
+    <img src="assets/codesense.svg" alt="CodeSense — AI Developer Tool" width="49%" />
+  </a>
+  <a href="https://personal-expense-tracker-topaz.vercel.app">
+    <img src="assets/expense-tracker.svg" alt="Expense Tracker — Personal Finance" width="49%" />
+  </a>
+</p>
+
 <h2 align="center">Languages and activity</h2>
 
 ---
