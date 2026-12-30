@@ -26,12 +26,3 @@ I'm **Aaditi Deshmukh**, a second-year BSc Computer Science student from Mumbai,
     <img src="assets/expense-tracker.svg" alt="Expense Tracker — Personal Finance" width="49%" />
   </a>
 </p>
-
-<h2 align="center">Languages and activity</h2>
-
----
-
-<p align="center">
-  <img src="assets/radar.svg" alt="Language Radar" width="49%" />
-  <img src="assets/languages.svg" alt="Top Languages" width="49%" />
-</p>
