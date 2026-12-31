@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="390" viewBox="0 0 440 390" role="img" aria-label="Language Radar">
   <title>Language Radar</title>
-  <desc>Top languages: TypeScript 95%, PLpgSQL 2.1%, Python 1.6%, CSS 1.2%, JavaScript 0.2%</desc>
+  <desc>Top languages: TypeScript 93%, Python 3.3%, PLpgSQL 2.0%, CSS 1.2%, JavaScript 0.2%</desc>
   <rect x="1" y="1" width="438" height="388" rx="10" fill="#0b0e14" stroke="#e6edf3" stroke-width="1.2" />
   <text x="22" y="34" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="16.5" font-weight="600" fill="#39d99a">Language Radar</text>
   <polygon points="220.0,190.5 244.3,208.1 235.0,236.6 205.0,236.6 195.7,208.1" fill="none" stroke="#2d333b" stroke-width="1" />
@@ -12,15 +12,15 @@
   <line x1="220.0" y1="216.0" x2="280.0" y2="298.5" stroke="#2d333b" stroke-width="1" />
   <line x1="220.0" y1="216.0" x2="160.0" y2="298.5" stroke="#2d333b" stroke-width="1" />
   <line x1="220.0" y1="216.0" x2="123.0" y2="184.5" stroke="#2d333b" stroke-width="1" />
-  <polygon points="220.0,114.0 222.1,215.3 221.0,217.4 219.2,217.0 219.8,215.9" fill="#39d99a" fill-opacity="0.22" stroke="#39d99a" stroke-width="2.2" stroke-linejoin="round" />
+  <polygon points="220.0,114.0 223.4,214.9 221.3,217.8 219.2,217.0 219.8,215.9" fill="#39d99a" fill-opacity="0.22" stroke="#39d99a" stroke-width="2.2" stroke-linejoin="round" />
   <circle cx="220.0" cy="114.0" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
-  <circle cx="222.1" cy="215.3" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
-  <circle cx="221.0" cy="217.4" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
+  <circle cx="223.4" cy="214.9" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
+  <circle cx="221.3" cy="217.8" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
   <circle cx="219.2" cy="217.0" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
   <circle cx="219.8" cy="215.9" r="3.8" fill="#62f0b8" stroke="#0b0e14" stroke-width="1" />
   <text x="220.0" y="98.0" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">TypeScript</text>
-  <text x="332.3" y="184.2" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">PLpgSQL</text>
-  <text x="290.2" y="321.8" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">Python</text>
+  <text x="332.3" y="184.2" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">Python</text>
+  <text x="290.2" y="321.8" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">PLpgSQL</text>
   <text x="149.8" y="321.8" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">CSS</text>
   <text x="107.7" y="184.2" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif' font-size="12.5" font-weight="500" fill="#f0f6fc">JavaScript</text>
 </svg>
